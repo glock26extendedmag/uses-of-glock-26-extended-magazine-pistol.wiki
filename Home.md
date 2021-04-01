@@ -2,9 +2,7 @@
 
 Its stock is available in wood for those who want a more classic model with the usual aesthetics; and synthetic for those looking for a greater resistance to scratches and total lightness of the equipment. All models come equipped with a pistol with a classic low-angle grip, which is easily modifiable if we want to improve its grip in different shooting conditions. [See here](http://aitarms.com/product/glock-26-extended-mag/) for more information.
 
-              ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQlxu1rDN3zxqMRNvn9eFZONzfuLbX0wAMYA&usqp=CAU)
-
-
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQlxu1rDN3zxqMRNvn9eFZONzfuLbX0wAMYA&usqp=CAU)
 
 The latest stock models that incorporate the Tikka rifles have been improved with an anti-slip system in different grip zones to ensure contact with the weapon even in the worst wet and cold situations. To this improvement, an improved butt plate is also added that absorbs a greater recoil when shooting, which allows a faster repetition and not to lose sight of our piece after the shot.
 
